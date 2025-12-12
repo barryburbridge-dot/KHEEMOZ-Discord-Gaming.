@@ -1,0 +1,52 @@
+
+     /* Neon rosa glow per tutti i testi */
+body, h1, h2, h3, h4, h5, h6, p, a, li, span {
+    color: #ff66b2; /* rosa neon */
+    text-shadow:
+       0 0 5px #ff66b2,
+       0 0 10px #ff66b2,
+       0 0 20px #ff33a6,
+       0 0 30px #ff33a6,
+       0 0 40px #ff1a8c,
+       0 0 50px #ff1a8c,
+       0 0 60px #ff1a8c;
+    font-weight: 600;
+}
+
+/* Pulsanti Discord neon */
+.btn-discord {
+    background-color: #ff33a6;
+    color: white;
+    font-weight: 700;
+    box-shadow:
+       0 0 10px #ff33a6,
+       0 0 20px #ff33a6;
+    border: none;
+    transition: background-color 0.3s ease;
+}
+
+.btn-discord:hover {
+    background-color: #ff1a8c;
+    box-shadow:
+       0 0 20px #ff1a8c,
+       0 0 30px #ff1a8c;
+}
+
+/* Navbar link neon */
+.navbar a.nav-link, .navbar-brand {
+    color: #ff66b2 !important;
+    text-shadow:
+        0 0 5px #ff66b2,
+        0 0 10px #ff33a6;
+    font-weight: 700;
+}
+
+/* Card titoli neon */
+.server-card h4 {
+    color: #ff33a6;
+    text-shadow:
+        0 0 5px #ff33a6,
+        0 0 10px #ff1a8c;
+    font-weight: 700;
+}
+
